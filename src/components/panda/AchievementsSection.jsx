@@ -50,11 +50,6 @@ export default function AchievementsSection() {
                   {item.desc}
                 </p>
               </div>
-
-              <div className="mt-6 pt-3 border-t border-[#111111]/10 flex items-center justify-between text-[10px] font-mono font-bold text-[#111111]">
-                <span>VERIFIED PODIUM</span>
-                <span className="text-[#FF1E27]">🏆 ✦</span>
-              </div>
             </div>
           ))}
         </div>

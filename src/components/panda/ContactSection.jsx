@@ -15,10 +15,9 @@ export default function ContactSection() {
       <div className="max-w-5xl mx-auto px-4 sm:px-8 text-center flex flex-col items-center">
         
         {/* Section Pill */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white border-2 border-[#111111] shadow-[2px_2px_0px_#111111] mb-6">
-          <span className="w-2 h-2 bg-[#FF1E27] animate-pulse" />
+        <div className="inline-flex items-center px-3.5 py-1.5 bg-white border-2 border-[#111111] shadow-[2px_2px_0px_#111111] mb-6">
           <span className="font-mono text-xs font-bold text-[#111111] uppercase tracking-wider">
-            INITIATE COLLABORATION // 2026
+            AVAILABLE FOR 2026
           </span>
         </div>
 
@@ -39,7 +38,7 @@ export default function ContactSection() {
               DIRECT INBOX
             </span>
             <span className="font-mono text-xs font-bold text-[#FF1E27]">
-              ● FASTEST RESPONSE
+              FASTEST RESPONSE
             </span>
           </div>
 
@@ -62,19 +61,19 @@ export default function ContactSection() {
               onClick={handleCopyEmail}
               className="flex-1 py-3.5 rounded bg-white border-2 border-[#111111] font-mono text-xs font-bold shadow-brutal hover:bg-[#111111] hover:text-white transition-all"
             >
-              {copiedEmail ? 'COPIED TO CLIPBOARD! ✓' : 'COPY EMAIL 📋'}
+              {copiedEmail ? 'COPIED TO CLIPBOARD' : 'COPY EMAIL'}
             </button>
             <a
               href={`mailto:${personalInfo.email}`}
               className="flex-1 text-center py-3.5 rounded bg-[#FF1E27] text-white border-2 border-[#111111] font-mono text-xs font-bold shadow-brutal hover:bg-[#111111] transition-all"
             >
-              SEND DIRECT EMAIL ✉️
+              SEND EMAIL ↗
             </a>
           </div>
 
-          <div className="mt-8 pt-4 border-t border-[#111111]/10 flex items-center justify-between text-xs font-mono text-[#666666]">
-            <span>📍 Noida / Delhi NCR, India</span>
-            <span>📞 {personalInfo.phone}</span>
+          <div className="mt-8 pt-4 border-t border-[#111111]/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-mono text-[#666666]">
+            <span>Noida / Delhi NCR, India</span>
+            <span>{personalInfo.phone}</span>
           </div>
         </div>
 
@@ -130,15 +129,8 @@ export default function ContactSection() {
             className="flex items-center gap-2 px-5 py-2.5 rounded bg-[#FF1E27] text-white border-2 border-[#111111] text-xs font-mono font-bold shadow-brutal hover:bg-[#111111] transition-all"
           >
             <span>RESUME</span>
-            <span>📄</span>
+            <span className="text-[10px]">↗</span>
           </a>
-        </div>
-
-        {/* 3 Brutalist Glyphs at Bottom */}
-        <div className="mt-16 flex items-center justify-center gap-4 text-[#111111]">
-          <span>✦</span>
-          <span>✦</span>
-          <span>♣</span>
         </div>
 
       </div>

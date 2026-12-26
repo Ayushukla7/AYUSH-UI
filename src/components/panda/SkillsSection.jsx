@@ -43,18 +43,6 @@ export default function SkillsSection() {
       tags: ["Vector Badges", "Apparel Prints", "Brand Marks", "Iconography"]
     },
     {
-      name: "Adobe After Effects",
-      role: "Motion Graphics & Micro-Animations",
-      badge: "Motion Visuals",
-      logo: (
-        <div className="w-10 h-10 rounded bg-[#1F004D] border-2 border-[#111111] flex items-center justify-center text-[#9999FF] font-black text-xl font-mono shadow-[2px_2px_0px_#111111]">
-          Ae
-        </div>
-      ),
-      description: "Kinetic typography, UI micro-interaction teaser loops, social reveal animations, and technical video key visuals.",
-      tags: ["UI Loops", "Kinetic Typography", "Event Teasers", "Keyframing"]
-    },
-    {
       name: "React.js & Tailwind",
       role: "Frontend Component Engineering",
       badge: "Production Code",
@@ -104,7 +92,7 @@ export default function SkillsSection() {
           </div>
 
           <div className="font-mono text-xs font-bold text-[#111111] bg-white border-2 border-[#111111] px-3 py-1 shadow-[2px_2px_0px_#111111]">
-            6 PRIMARY CREATIVE SUITES
+            5 CORE TOOLS
           </div>
         </div>
 
@@ -113,7 +101,7 @@ export default function SkillsSection() {
           {tools.map((tool, idx) => (
             <div
               key={idx}
-              className="bg-white border-2 border-[#111111] p-6 shadow-brutal flex flex-col justify-between group hover:shadow-brutal-lg hover:border-[#FF1E27] transition-all"
+              className={`bg-white border-2 border-[#111111] p-6 shadow-brutal flex flex-col justify-between group hover:shadow-brutal-lg hover:border-[#FF1E27] transition-all ${idx === 0 ? 'lg:col-span-2' : ''}`}
             >
               <div>
                 <div className="flex items-center justify-between pb-4 border-b border-[#111111]/10 mb-4">

@@ -21,7 +21,7 @@ export default function ExperienceSection() {
           </div>
 
           <div className="font-mono text-xs font-bold text-[#111111] bg-white border-2 border-[#111111] px-3.5 py-1.5 shadow-[2px_2px_0px_#111111]">
-            4 VERIFIED ROLES
+            4 ROLES
           </div>
         </div>
 
@@ -51,33 +51,26 @@ export default function ExperienceSection() {
                       {exp.period}
                     </span>
                     {exp.isCurrent && (
-                      <span className="px-2 py-0.5 bg-[#FF1E27] text-white font-mono text-[9px] font-bold uppercase flex items-center gap-1">
-                        <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
-                        <span>ACTIVE</span>
+                      <span className="px-2 py-0.5 bg-[#FF1E27] text-white font-mono text-[9px] font-bold uppercase">
+                        CURRENT
                       </span>
                     )}
                   </div>
                 </div>
 
-                <div className="flex items-center gap-1.5 text-xs text-[#666666] font-mono mb-5">
-                  <span>📍</span>
-                  <span>{exp.location}</span>
+                <div className="text-xs text-[#666666] font-mono mb-5">
+                  {exp.location}
                 </div>
 
                 {/* Highlights */}
                 <ul className="space-y-2.5 font-sans">
                   {exp.highlights.map((point, pIdx) => (
                     <li key={pIdx} className="text-xs sm:text-[13px] text-[#333333] leading-relaxed flex items-start gap-2.5">
-                      <span className="text-[#FF1E27] font-bold mt-0.5">✦</span>
+                      <span className="text-[#FF1E27] font-bold">—</span>
                       <span>{point}</span>
                     </li>
                   ))}
                 </ul>
-              </div>
-
-              <div className="mt-8 pt-4 border-t border-[#111111]/10 flex items-center justify-between text-[11px] font-mono text-[#666666]">
-                <span>VERIFIED RECORD</span>
-                <span className="font-bold text-[#111111]">AYUSH SHUKLA ✦</span>
               </div>
             </div>
           ))}

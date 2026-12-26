@@ -68,7 +68,7 @@ export default function ProjectsSection({ onOpenImage }) {
             <div className="flex flex-wrap items-center justify-between gap-3 pb-5 border-b-2 border-[#111111]/10 mb-8">
               <div className="flex items-center gap-2.5">
                 <span className="px-3 py-1 bg-[#FF1E27] text-white font-mono text-[11px] font-bold">
-                  ★ SIH PODIUM WINNER
+                  SIH PODIUM WINNER
                 </span>
                 <span className="font-mono text-xs font-bold text-[#111111] uppercase tracking-wide">
                   PROJECT 01 // SAAS ACADEMIC INTELLIGENCE

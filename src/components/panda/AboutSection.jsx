@@ -24,7 +24,7 @@ export default function AboutSection() {
                     : 'bg-white text-[#111111] hover:bg-[#FF1E27] hover:text-white hover:border-[#FF1E27]'
                 }`}
               >
-                ✦ EDITORIAL CAMPAIGN
+                EDITORIAL CAMPAIGN
               </button>
               <button
                 onClick={() => setActiveVisual('coffee')}
@@ -34,7 +34,7 @@ export default function AboutSection() {
                     : 'bg-white text-[#111111] hover:bg-[#FF1E27] hover:text-white hover:border-[#FF1E27]'
                 }`}
               >
-                ☕ COMMERCIAL AD
+                COMMERCIAL AD
               </button>
             </div>
 
@@ -190,20 +190,20 @@ export default function AboutSection() {
           {/* Micro Top Ticker Bar */}
           <div className="absolute top-8 left-0 right-0 overflow-hidden py-1 border-y border-white/10 opacity-70">
             <div className="animate-marquee flex items-center gap-8 whitespace-nowrap text-white font-mono text-[10px] tracking-widest uppercase">
-              <span>✦ CREATIVE DIRECTION</span>
-              <span className="text-[#FF1E27]">●</span>
+              <span>CREATIVE DIRECTION</span>
+              <span className="text-[#FF1E27]">/</span>
               <span>UI/UX & PRODUCT DESIGN</span>
-              <span className="text-[#FF1E27]">●</span>
+              <span className="text-[#FF1E27]">/</span>
               <span>ONI CARES</span>
-              <span className="text-[#FF1E27]">●</span>
+              <span className="text-[#FF1E27]">/</span>
               <span>TECHNOVATION</span>
-              <span className="text-[#FF1E27]">●</span>
-              <span>✦ CREATIVE DIRECTION</span>
-              <span className="text-[#FF1E27]">●</span>
+              <span className="text-[#FF1E27]">/</span>
+              <span>CREATIVE DIRECTION</span>
+              <span className="text-[#FF1E27]">/</span>
               <span>UI/UX & PRODUCT DESIGN</span>
-              <span className="text-[#FF1E27]">●</span>
+              <span className="text-[#FF1E27]">/</span>
               <span>ONI CARES</span>
-              <span className="text-[#FF1E27]">●</span>
+              <span className="text-[#FF1E27]">/</span>
               <span>TECHNOVATION</span>
             </div>
           </div>
@@ -227,9 +227,8 @@ export default function AboutSection() {
               </div>
 
               {/* Floating Pill Below Portrait */}
-              <div className="absolute -bottom-3.5 left-1/2 -translate-x-1/2 px-4 sm:px-5 py-1.5 rounded-full bg-[#111111] border-2 border-[#FF1E27] text-white font-mono text-[10px] sm:text-xs font-bold tracking-wider whitespace-nowrap shadow-brutal flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#FF1E27] animate-pulse" />
-                <span>CREATIVE DIRECTION & UI/UX</span>
+              <div className="absolute -bottom-3.5 left-1/2 -translate-x-1/2 px-4 sm:px-5 py-1.5 rounded-full bg-[#111111] border-2 border-[#FF1E27] text-white font-mono text-[10px] sm:text-xs font-bold tracking-wider whitespace-nowrap shadow-brutal">
+                CREATIVE DIRECTION & UI/UX
               </div>
             </div>
 

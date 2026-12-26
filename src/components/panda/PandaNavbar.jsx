@@ -30,7 +30,7 @@ export default function PandaNavbar() {
               AYUSH SHUKLA
             </span>
             <span className="text-[10px] font-mono font-bold text-[#FF1E27]">
-              ✦ '26
+              '26
             </span>
           </div>
         </a>
@@ -41,10 +41,9 @@ export default function PandaNavbar() {
             <a
               key={idx}
               href={item.href}
-              className="px-3 py-1.5 rounded text-[11px] font-mono font-bold tracking-wider text-[#222222] hover:text-white hover:bg-[#111111] transition-all flex items-center gap-1 group"
+              className="px-3 py-1.5 rounded text-[11px] font-mono font-bold tracking-wider text-[#222222] hover:text-white hover:bg-[#111111] transition-all"
             >
-              <span className="text-[9px] text-[#FF1E27] opacity-0 group-hover:opacity-100 transition-opacity">✦</span>
-              <span>{item.label}</span>
+              {item.label}
             </a>
           ))}
         </nav>
@@ -55,10 +54,9 @@ export default function PandaNavbar() {
             href="/resume.html"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-3.5 py-1.5 rounded bg-white border-2 border-[#111111] text-xs font-mono font-bold shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-white transition-all flex items-center gap-1.5"
+            className="px-3.5 py-1.5 rounded bg-white border-2 border-[#111111] text-xs font-mono font-bold shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-white transition-all"
           >
-            <span>RESUME</span>
-            <span className="text-[10px]">📄</span>
+            RESUME
           </a>
 
           <a
@@ -102,7 +100,7 @@ export default function PandaNavbar() {
               rel="noopener noreferrer"
               className="flex-1 text-center py-2.5 bg-white border-2 border-[#111111] text-xs font-mono font-bold"
             >
-              RESUME 📄
+              RESUME
             </a>
             <a
               href="#contact"

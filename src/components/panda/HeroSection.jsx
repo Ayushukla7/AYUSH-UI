@@ -36,14 +36,6 @@ export default function HeroSection() {
             <span className="absolute -bottom-1 -left-1 w-2.5 h-2.5 border-b-2 border-l-2 border-[#FF1E27]" />
             <span className="absolute -bottom-1 -right-1 w-2.5 h-2.5 border-b-2 border-r-2 border-[#FF1E27]" />
 
-            {/* Live Indicator */}
-            <div className="flex items-center gap-1.5 flex-shrink-0">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#FF1E27] animate-pulse" />
-              <span className="font-mono text-[10px] text-[#888888] font-bold tracking-widest uppercase hidden sm:inline">
-                ID //
-              </span>
-            </div>
-
             {/* Prominent Hindi Name in Editorial Devanagari */}
             <span className="font-hindi text-2xl sm:text-3xl md:text-4xl text-[#111111] font-normal leading-none tracking-wide pt-1">
               आयुष शुक्ला
@@ -58,12 +50,9 @@ export default function HeroSection() {
                 AYUSH SHUKLA
               </span>
               <span className="font-mono text-[9px] sm:text-[10px] text-[#666666] font-bold tracking-wider uppercase">
-                UI/UX & GRAPHIC DESIGNER
+                UI/UX & Graphic Designer
               </span>
             </div>
-
-            {/* Accent Sparkle Glyph */}
-            <span className="text-[#FF1E27] text-xs sm:text-sm font-bold ml-0.5">✦</span>
           </div>
         </div>
 
@@ -102,26 +91,10 @@ export default function HeroSection() {
           </span>
         </div>
 
-        {/* 3 Iconic Neo-Brutalist Glyphs Below: 8-Point Star, 4-Point Star, 3-Leaf Clover */}
-        <div className="mt-16 sm:mt-24 flex items-center justify-center gap-6 sm:gap-8 text-[#111111]">
-          {/* 8-point sparkle star */}
-          <svg className="w-6 h-6 sm:w-8 sm:h-8 fill-current hover:text-[#FF1E27] transition-colors" viewBox="0 0 24 24">
-            <path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z" />
-          </svg>
-
-          {/* 4-point diamond star */}
-          <svg className="w-6 h-6 sm:w-8 sm:h-8 fill-current hover:text-[#FF1E27] transition-colors" viewBox="0 0 24 24">
-            <path d="M12 1 L15 10 L24 12 L15 14 L12 23 L9 14 L0 12 L9 10 Z" />
-          </svg>
-
-          {/* 3-leaf club / clover */}
-          <svg className="w-7 h-7 sm:w-9 sm:h-9 fill-current hover:text-[#FF1E27] transition-colors" viewBox="0 0 24 24">
-            <circle cx="12" cy="7" r="5" />
-            <circle cx="7" cy="14" r="5" />
-            <circle cx="17" cy="14" r="5" />
-            <path d="M12 13 L12 22 L10 22 L14 22 Z" stroke="currentColor" strokeWidth="2.5" />
-          </svg>
-        </div>
+        {/* Clean One-Line Descriptor */}
+        <p className="mt-16 sm:mt-24 font-mono text-xs sm:text-sm text-[#444444] tracking-wide max-w-md mx-auto">
+          UI/UX, design systems & visual identity — Noida, India
+        </p>
 
         {/* Action Pills with Generous Spacing */}
         <div className="mt-10 sm:mt-14 flex flex-wrap items-center justify-center gap-4">

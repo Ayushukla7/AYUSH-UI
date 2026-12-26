@@ -19,7 +19,6 @@ export const personalInfo = {
     "Figma",
     "Adobe Photoshop",
     "Adobe Illustrator",
-    "Adobe After Effects",
     "React.js & Tailwind CSS"
   ],
   experience: [
@@ -108,7 +107,6 @@ export const resumeData = {
       "Canva",
       "Adobe Photoshop",
       "Adobe Illustrator",
-      "Adobe After Effects",
       "Components",
       "Typography",
       "Grids",
