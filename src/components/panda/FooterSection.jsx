@@ -47,14 +47,6 @@ export default function FooterSection() {
           >
             Instagram
           </a>
-          <a
-            href="/resume.html"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-[#FF1E27] transition-colors"
-          >
-            Resume
-          </a>
         </div>
 
         {/* Right: Back to Top */}
