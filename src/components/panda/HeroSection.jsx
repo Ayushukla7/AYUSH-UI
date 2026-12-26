@@ -18,7 +18,7 @@ export default function HeroSection() {
             EDITION //
           </span>
           <span className="font-extended font-black text-xs sm:text-sm tracking-[0.25em]">
-            2026
+            2027
           </span>
         </div>
       </div>

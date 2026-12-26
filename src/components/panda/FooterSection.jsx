@@ -16,7 +16,7 @@ export default function FooterSection() {
             AYUSH SHUKLA
           </span>
           <span className="text-[#999999]">/</span>
-          <span>© 2026</span>
+          <span>© 2027</span>
           <span className="hidden md:inline text-[#999999]">/</span>
           <span className="hidden md:inline text-[#666666]">UI/UX & Graphic Designer</span>
         </div>
